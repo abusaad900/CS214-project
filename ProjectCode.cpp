@@ -276,13 +276,15 @@ private:
         return false;
     }
 
-    void loadDefaultSpots() {
+  void loadDefaultSpots() {
         vector<Spot> defaults = {
-            {"A101", "A", 1, 10, false},
-            {"A102", "A", 1, 15, false},
-            {"B201", "B", 2, 25, false},
-            {"B312", "B", 3, 40, false},
-            {"C101", "C", 1, 55, true}
+            {"A1", "A", 1, 10, false},
+            {"A4", "A", 1, 25, false},
+            {"A8", "A", 2, 45, false},
+            {"B3", "B", 1, 18, false},
+            {"B6", "B", 2, 32, false},
+            {"B7", "B", 2, 38, false},
+            {"C2", "C", 1, 15, false}
         };
         for (const Spot& s : defaults) {
             table.insert(s);
